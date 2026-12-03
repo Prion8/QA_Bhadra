@@ -1,5 +1,6 @@
 from selenium.webdriver.common.by import By
 import time
+import logging
 
 class Loginpage:
     def __init__(self, driver):
@@ -24,7 +25,7 @@ class Loginpage:
     def click_login(self):
         self.driver.find_element(*self.login_button).click()
         time.sleep(2)
-
+logging.warning("page load successfully")
 
 
 
